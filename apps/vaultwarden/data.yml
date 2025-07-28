@@ -1,0 +1,14 @@
+additionalProperties:
+  key: vaultwarden
+  name: vaultwarden
+  tags:
+    - Tool
+  shortDescZh: 开源密码管理服务
+  shortDescEn: Open source password management service
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  website: https://github.com/dani-garcia/vaultwarden
+  github: https://github.com/dani-garcia/vaultwarden
+  document: https://github.com/dani-garcia/vaultwarden

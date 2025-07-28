@@ -1,0 +1,9 @@
+services:
+  vaultwarden:
+    image: vaultwarden/server:latest
+    container_name: ${CONTAINER_NAME}
+    restart: ${RESTART_POLICY}
+    volumes:
+      - ${DATA_PATH}:/data/
+    ports:
+      - ${SERVER_PORT}:80
