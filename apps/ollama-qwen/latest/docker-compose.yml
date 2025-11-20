@@ -1,0 +1,26 @@
+version: "3.9"
+services:
+  ollama-qwen:
+    image: ollama/ollama:latest
+    container_name: ${CONTAINER_NAME}
+    restart: ${RESTART_POLICY}
+    ports:
+      - "${SERVER_PORT}:11434"
+    volumes:
+      - ${DATA_PATH}:/root/.ollama
+    networks:
+      - ai_net_qwen
+    entrypoint: >
+      sh -c "
+        ollama serve &
+        sleep 8 &&
+        for i in 1 2 3 4 5; do
+          ollama pull ${MODEL_NAME} && break || echo 'Retrying in 10s...' && sleep 10;
+        done &&
+        wait
+      "
+
+networks:
+  ai_net_qwen:
+    name: ${NETWORK_NAME}
+    driver: bridge

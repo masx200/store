@@ -1,0 +1,47 @@
+additionalProperties:
+  formFields:
+    - default: "always"
+      edit: true
+      envKey: RESTART_POLICY
+      labelEn: Restart Policy
+      labelZh: 重启策略
+      required: true
+      type: select
+      values:
+        - label: "Always"
+          value: "always"
+        - label: "Unless Stopped"
+          value: "unless-stopped"
+        - label: "On Failure"
+          value: "on-failure"
+        - label: "No"
+          value: "no"
+    - default: "./ollama-qwen-data"
+      edit: true
+      envKey: DATA_PATH
+      labelEn: Data Path
+      labelZh: 数据路径
+      required: true
+      type: text
+    - default: "11435"
+      edit: true
+      envKey: SERVER_PORT
+      labelEn: Server Port
+      labelZh: 服务端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: "qwen2.5:0.5b"
+      edit: true
+      envKey: MODEL_NAME
+      labelEn: Model Name
+      labelZh: 模型名称
+      required: true
+      type: text
+    - default: "ai_net_qwen"
+      edit: true
+      envKey: NETWORK_NAME
+      labelEn: Network Name
+      labelZh: 网络名称
+      required: true
+      type: text

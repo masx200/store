@@ -1,0 +1,14 @@
+additionalProperties:
+  key: ollama-qwen
+  name: Ollama Qwen
+  tags:
+    - Tool
+  shortDescZh: 预加载通义千问模型的 Ollama 服务
+  shortDescEn: Ollama service preloading the Qwen model.
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  website: https://ollama.com/
+  github: https://github.com/ollama/ollama
+  document: https://ollama.com/library/qwen2.5

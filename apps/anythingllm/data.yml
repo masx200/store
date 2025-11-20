@@ -1,0 +1,14 @@
+additionalProperties:
+  key: anythingllm
+  name: AnythingLLM
+  tags:
+    - Tool
+  shortDescZh: 支持多模型的聊天与知识库界面，预设连接 Qwen Ollama
+  shortDescEn: AnythingLLM web UI preconfigured for the Qwen Ollama backend.
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  recommend: 0
+  website: https://anythingllm.com/
+  github: https://github.com/Mintplex-Labs/anything-llm
+  document: https://docs.anythingllm.com/

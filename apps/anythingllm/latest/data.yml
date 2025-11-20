@@ -1,0 +1,54 @@
+additionalProperties:
+  formFields:
+    - default: "always"
+      edit: true
+      envKey: RESTART_POLICY
+      labelEn: Restart Policy
+      labelZh: 重启策略
+      required: true
+      type: select
+      values:
+        - label: "Always"
+          value: "always"
+        - label: "Unless Stopped"
+          value: "unless-stopped"
+        - label: "On Failure"
+          value: "on-failure"
+        - label: "No"
+          value: "no"
+    - default: "./anythingllm-data"
+      edit: true
+      envKey: DATA_PATH
+      labelEn: Data Path
+      labelZh: 数据路径
+      required: true
+      type: text
+    - default: "/app/server/storage"
+      edit: true
+      envKey: STORAGE_DIR
+      labelEn: Storage Directory
+      labelZh: 存储目录
+      required: true
+      type: text
+    - default: "3007"
+      edit: true
+      envKey: SERVER_PORT
+      labelEn: Server Port
+      labelZh: 服务端口
+      required: true
+      rule: paramPort
+      type: number
+    - default: "http://ollama-qwen:11434"
+      edit: true
+      envKey: OLLAMA_BASE_URL
+      labelEn: Ollama Base URL
+      labelZh: Ollama 地址
+      required: true
+      type: text
+    - default: "ai_net_qwen"
+      edit: true
+      envKey: NETWORK_NAME
+      labelEn: Network Name
+      labelZh: 网络名称
+      required: true
+      type: text
